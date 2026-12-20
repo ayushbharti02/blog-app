@@ -3,8 +3,8 @@
 A full-stack blogging application built with **React (Vite), Node.js, Express, and MongoDB Atlas** featuring JWT authentication, blog publishing, search, tags, likes, and user profiles.
 
 ## Live Links
-- **Live App:** [YOUR_BLOG_VERCEL_URL](https://bloghub-ayush.vercel.app/)
-- **Backend API (Health Check):** [blog-app-bkg9.onrender.com/api/health](https://blog-app-bkg9.onrender.com/api/health)
+- **Live App:** [Visit BlogHub](https://bloghub-ayush.vercel.app/)
+- **Backend API (Health Check):** [Check API Health](https://blog-app-bkg9.onrender.com/api/health)
 
 ---
 
